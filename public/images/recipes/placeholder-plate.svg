@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="No photo available for this dish yet">
+  <rect width="640" height="440" fill="#FFF8F0" />
+  <g opacity="0.5">
+    <circle cx="118" cy="72" r="7" fill="#FFE1CF" />
+    <circle cx="540" cy="106" r="10" fill="#DDEBDD" />
+    <circle cx="486" cy="372" r="6" fill="#FFE1CF" />
+    <circle cx="92" cy="330" r="8" fill="#DDEBDD" />
+  </g>
+  <circle cx="320" cy="212" r="122" fill="#FFFCF7" stroke="#E8D8C8" stroke-width="7" />
+  <circle cx="320" cy="212" r="86" fill="#FFF8F0" stroke="#EFE3D5" stroke-width="5" />
+  <g stroke="#C9B7A6" stroke-width="9" stroke-linecap="round">
+    <path d="M150 150v56" />
+    <path d="M136 150v34" />
+    <path d="M164 150v34" />
+    <path d="M150 206v84" />
+    <path d="M490 150c-16 0-26 16-26 38s10 34 26 34v72" />
+  </g>
+  <g fill="#F47B43" opacity="0.9">
+    <circle cx="292" cy="196" r="13" />
+    <circle cx="342" cy="228" r="10" />
+  </g>
+  <g fill="#8FBF95" opacity="0.9">
+    <path d="M312 240c14-16 34-10 34-10s-8 20-24 18c-8-1-10-8-10-8Z" />
+  </g>
+  <text x="320" y="392" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="700" fill="#A6968B">
+    Photo coming soon
+  </text>
+</svg>

@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   SmartKitchen AI design tokens (warm cream · orange · peach · sage).
+   Use these named utilities everywhere (bg-brand, text-ink, border-line…)
+   so every page shares one visual identity.
+   ------------------------------------------------------------------ */
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-brand: #f47b43;
+  --color-brand-deep: #f06424;
+  --color-cream: #fff8f0;
+  --color-cream-deep: #f5ece2;
+  --color-ivory: #fffcf7;
+  --color-peach: #ffe1cf;
+  --color-peach-soft: #fff1e6;
+  --color-peach-border: #f3d2bc;
+  --color-spice: #8e3c15;
+  --color-sage: #ddebdd;
+  --color-sage-line: #cfe2cf;
+  --color-sage-ink: #234b30;
+  --color-ink: #30231d;
+  --color-ink-soft: #5c4d43;
+  --color-muted: #76675d;
+  --color-muted-soft: #9e8e83;
+  --color-line: #efe3d5;
+  --color-line-soft: #f3e8dc;
+  --color-line-strong: #e8d8c8;
+}
+
+:root {
+  --background: #fff8f0;
+  --foreground: #30231d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Only the root element scrolls horizontally-hidden. `clip` on body keeps
+   position: sticky working for the global navigation bar. */
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: clip;
+  background:
+    radial-gradient(circle at 12% 4%, rgba(255, 225, 207, 0.55), transparent 32%),
+    radial-gradient(circle at 88% 8%, rgba(221, 235, 221, 0.55), transparent 28%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(244, 123, 67, 0.22);
+  color: #30231d;
+}
+
+:focus-visible {
+  outline: 2px solid #f47b43;
+  outline-offset: 2px;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #fbf3e8 25%, #f2e4d4 37%, #fbf3e8 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.15);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+}
+
+.scan-pulse::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 9999px;
+  border: 2px solid #f47b43;
+  animation: pulse-ring 1.6s ease-out infinite;
+}
+
+.prose-steps li + li {
+  margin-top: 0.75rem;
+}
+
+/* Hide scrollbars cleanly on horizontal mobile snap carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

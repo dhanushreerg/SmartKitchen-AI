@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/admin/recipe-images/process?limit=2",
+      "schedule": "*/10 * * * *"
+    }
+  ]
+}
